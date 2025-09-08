@@ -1,0 +1,23 @@
+# Base requirements
+transformers>=4.30.0
+torch>=2.0.0
+accelerate>=0.20.0
+bitsandbytes>=0.39.0
+sentencepiece>=0.1.99
+protobuf>=4.23.3
+
+# Optional: OpenAI (if using GPT)
+openai>=0.27.0
+
+# Model-specific requirements
+# Uncomment the model you want to use:
+
+# For Llama-2
+# pip install --upgrade huggingface_hub
+# requires manual download and setup of Llama-2 weights
+
+# For Dolly
+# databricks/dolly-v2-7b will be downloaded automatically
+
+# For FLAN-T5
+# google/flan-t5-large will be downloaded automatically

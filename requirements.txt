@@ -1,0 +1,14 @@
+requests
+tqdm
+pandas>=2.0
+numpy
+pydantic>=2.0
+pyyaml
+regex
+beautifulsoup4
+lxml
+networkx
+matplotlib
+python-dotenv
+spacy>=3.7
+scispacy

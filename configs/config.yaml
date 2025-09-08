@@ -1,0 +1,26 @@
+openalex:
+  query: '"silk fibroin" AND (hydrogel OR mechanical OR beta-sheet OR crystallinity)'
+  max_results: 2000       # ↓ only fetch 5 metadata records
+  per_page: 180           # ↓ small pages are fine for a smoke test
+  mailto: 'gourav.kumbhojkar@gmail.com'
+
+unpaywall:
+  use_unpaywall: true
+  email: 'gourav.kumbhojkar@gmail.com'   # must be a real email
+
+pdf:
+  download_dir: 'data/corpus'
+  max_pdfs: 2000                       # ↓ only try to download 5 PDFs
+
+parse:
+  sentence_min_len: 5
+  sentence_max_len: 1200
+
+ie:
+  use_spacy: false                  # set to false for first run (no model downloads)
+  spacy_model: 'en_core_sci_sm'
+  min_confidence: 0.3
+
+graph:
+  output_graphml: 'outputs/causal_graph.graphml'
+  output_edges_csv: 'outputs/edge_list.csv'

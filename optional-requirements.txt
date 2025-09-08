@@ -1,0 +1,4 @@
+camelot-py[cv]
+tabula-py
+pymupdf
+pint

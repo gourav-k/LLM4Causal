@@ -1,0 +1,27 @@
+# Rename to config.yaml and edit values.
+openalex:
+  query: '"silk" AND (hydrogel OR mechanical OR beta-sheet OR crystallinity)'
+  max_results: 150
+  per_page: 25
+  mailto: 'your_email@example.com'
+
+unpaywall:
+  use_unpaywall: true
+  email: 'your_email@example.com'
+
+pdf:
+  download_dir: 'data/corpus'
+  max_pdfs: 75
+
+parse:
+  sentence_min_len: 20
+  sentence_max_len: 600
+
+ie:
+  use_spacy: true
+  spacy_model: 'en_core_sci_sm'
+  min_confidence: 0.4
+
+graph:
+  output_graphml: 'outputs/causal_graph.graphml'
+  output_edges_csv: 'outputs/edge_list.csv'

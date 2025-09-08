@@ -1,0 +1,6 @@
+transformers>=4.30.0
+torch>=2.0.0
+spacy>=3.5.0
+en-core-sci-lg @ https://s3-us-west-2.amazonaws.com/ai2-s2-scispacy/releases/v0.5.1/en_core_sci_lg-0.5.1.tar.gz
+openai>=0.27.0
+scibert-scivocab-uncased @ https://huggingface.co/allenai/scibert_scivocab_uncased
